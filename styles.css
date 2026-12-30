@@ -1,0 +1,152 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #0c100f;
+  color: #eee8d8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at 50% 78%, rgb(173 65 21 / 13%), transparent 48%),
+    #0c100f;
+}
+
+button {
+  font: inherit;
+}
+
+.game-shell {
+  width: min(100% - 32px, 1120px);
+  padding: 28px 0;
+}
+
+.game-header {
+  margin-bottom: 16px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #d78a4c;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.19em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.7rem, 5vw, 2.5rem);
+  font-weight: 650;
+  letter-spacing: 0.025em;
+}
+
+h1 span {
+  color: #d3a66c;
+}
+
+.game-frame {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #62533d;
+  border-radius: 8px;
+  background: #171b19;
+  box-shadow: 0 24px 80px rgb(0 0 0 / 42%), 0 0 36px rgb(183 82 32 / 10%);
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.title-card {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  padding: 24px;
+  text-align: center;
+  background: linear-gradient(90deg, rgb(9 12 11 / 65%), rgb(9 12 11 / 24%), rgb(9 12 11 / 65%));
+  transition: opacity 240ms ease, visibility 240ms ease;
+}
+
+.title-card h2 {
+  margin: 4px 0 10px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.8rem, 5vw, 3.4rem);
+  font-weight: 400;
+}
+
+.intro {
+  max-width: 480px;
+  margin: 0 0 24px;
+  color: #c6c1b4;
+  line-height: 1.6;
+}
+
+.start-button {
+  min-height: 48px;
+  padding: 0 24px;
+  border: 1px solid #e6b577;
+  border-radius: 4px;
+  background: #a44e28;
+  color: #fff3dc;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 150ms ease, transform 150ms ease;
+}
+
+.start-button:hover {
+  transform: translateY(-2px);
+  background: #bd6032;
+}
+
+.start-button:focus-visible {
+  outline: 3px solid #8ad8d2;
+  outline-offset: 4px;
+}
+
+.game-frame.is-started .title-card {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.game-status {
+  position: absolute;
+  right: 16px;
+  bottom: 10px;
+  left: 16px;
+  margin: 0;
+  color: #e7d2ae;
+  font-size: 0.85rem;
+  text-shadow: 0 1px 5px #000;
+}
+
+.game-footer {
+  padding-top: 12px;
+  color: #8e9085;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111614">
+    <title>G1112 — Crucible Polariscope</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="game-header">
+        <p class="eyebrow">G1112 · FOUNDRY SYSTEMS</p>
+        <h1>Crucible <span>Polariscope</span></h1>
+      </header>
+
+      <section class="game-frame" aria-label="Game screen">
+        <canvas id="game-canvas" width="1280" height="720"
+          aria-label="Crucible Polariscope game canvas">
+          Your browser does not support HTML Canvas.
+        </canvas>
+        <div class="title-card" id="title-card">
+          <p class="eyebrow">LEVEL 01 · FOUNDRY CALIBRATION</p>
+          <h2>Read the hidden stress.</h2>
+          <p class="intro">Turn the light. Find the fracture. Bring the foundry back into balance.</p>
+          <button class="start-button" id="start-button" type="button">Start calibration</button>
+        </div>
+        <p class="game-status" id="game-status" role="status" aria-live="polite">
+          Calibration is standing by.
+        </p>
+      </section>
+      <footer class="game-footer">A quiet shift at the Crucible Works.</footer>
+    </main>
+  </body>
+</html>
