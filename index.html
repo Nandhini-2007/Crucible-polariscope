@@ -20,15 +20,54 @@
           aria-label="Crucible Polariscope game canvas">
           Your browser does not support HTML Canvas.
         </canvas>
+        <div class="game-ui" id="game-ui" hidden>
+          <header class="game-toolbar">
+            <p class="level-label"><span class="status-light"></span>LEVEL 01 <span>FOUNDRY CALIBRATION</span></p>
+            <p class="objective-label">OBJECTIVE <span>Inspect the bridge deck</span></p>
+            <p class="phase-label">PHASE 02 <span>LAYOUT ONLINE</span></p>
+          </header>
+
+          <div class="game-workspace">
+            <section class="play-area" aria-labelledby="play-area-title">
+              <div class="area-heading">
+                <p class="eyebrow">01 / MAIN PLAYING AREA</p>
+                <h2 id="play-area-title">Bridge alignment deck</h2>
+              </div>
+              <div class="bridge-bay" aria-hidden="true">
+                <span class="bay-label">BRIDGE BAY A</span>
+                <span class="bridge-outline"></span>
+                <span class="bay-caption">OPTICAL TEST BED · STANDBY</span>
+              </div>
+              <p class="area-note">Alignment instruments will be installed in the next phases.</p>
+            </section>
+
+            <aside class="control-panel" aria-labelledby="control-panel-title">
+              <div class="panel-heading">
+                <p class="eyebrow">02 / INSTRUMENTS</p>
+                <h2 id="control-panel-title">Control panel</h2>
+              </div>
+              <div class="control-placeholder">
+                <span class="control-lamp"></span>
+                <span class="control-copy">
+                  <strong>Polarizer bank</strong>
+                  <small>Controls staged · awaiting installation</small>
+                </span>
+                <span class="control-state">STANDBY</span>
+              </div>
+              <p class="panel-note">Rotation controls arrive in Phase 04.</p>
+            </aside>
+          </div>
+
+          <footer class="game-status" id="game-status" role="status" aria-live="polite">
+            Foundry calibration deck is ready.
+          </footer>
+        </div>
         <div class="title-card" id="title-card">
           <p class="eyebrow">LEVEL 01 · FOUNDRY CALIBRATION</p>
           <h2>Read the hidden stress.</h2>
           <p class="intro">Turn the light. Find the fracture. Bring the foundry back into balance.</p>
           <button class="start-button" id="start-button" type="button">Start calibration</button>
         </div>
-        <p class="game-status" id="game-status" role="status" aria-live="polite">
-          Calibration is standing by.
-        </p>
       </section>
       <footer class="game-footer">A quiet shift at the Crucible Works.</footer>
     </main>

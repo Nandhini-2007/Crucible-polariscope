@@ -1,6 +1,7 @@
 const canvas = document.querySelector("#game-canvas");
 const context = canvas.getContext("2d");
 const frame = document.querySelector(".game-frame");
+const gameUi = document.querySelector("#game-ui");
 const startButton = document.querySelector("#start-button");
 const status = document.querySelector("#game-status");
 
@@ -78,5 +79,6 @@ drawFoundry();
 
 startButton.addEventListener("click", () => {
   frame.classList.add("is-started");
-  status.textContent = "Calibration started. The foundry is waiting for its first filter.";
+  gameUi.hidden = false;
+  status.textContent = "Bridge alignment deck online. Filter controls arrive in Phase 04.";
 });
